@@ -1,0 +1,1 @@
+from menu_slider.menu_slider import MenuSlider
